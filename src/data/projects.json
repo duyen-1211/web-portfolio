@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Web react essential",
+    "imageSrc": "assets/project/project01.png",
+    "description": "This is a project made to learn latest languages ​​by building a website.",
+    "skills": ["React", "Express", "Node"],
+    "demo": "https://animated-starlight-c60d1a.netlify.app/",
+    "source": "https://github.com/duyen-1211/web-react-essential"
+  },
+  {
+    "title": "Web Investment Calculator",
+    "imageSrc": "assets/project/project02.png",
+    "description": "A React app to calculate and display investment growth.",
+    "skills": ["React", "Express", "Node", "JavaScript"],
+    "demo": "https://lecture004.netlify.app/",
+    "source": "https://github.com/duyen-1211/web-investor"
+  },
+  {
+    "title": "Project C",
+    "imageSrc": "assets/project/project03.png",
+    "description": "An online food shop for diverse dishes with fast delivery and quality service.",
+    "skills": ["React", "HTML", "CSS", "JavaScript"],
+    "demo": "https://heroic-quokka-d4df78.netlify.app/",
+    "source": "https://github.com/duyen-1211/web-food"
+  }
+]

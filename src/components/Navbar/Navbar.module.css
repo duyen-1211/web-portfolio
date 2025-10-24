@@ -1,0 +1,185 @@
+@import "../../vars.css";
+
+.navbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 61px;
+  z-index: 2;
+  margin: 0 10%;
+  transition: background 0.4s ease, box-shadow 0.4s ease;
+}
+
+.title {
+  font-size: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--color-text);
+  transition: color 0.3s ease;
+}
+
+.menuBtn {
+  display: none;
+}
+
+.menu {
+  display: flex;
+}
+
+.menuItems {
+  display: flex;
+  gap: 47px;
+  list-style: none;
+}
+
+.menuItems a {
+  font-size: 25px;
+  color: var(--color-text);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.menuItems a:hover {
+  color: var(--color-primary);
+}
+
+/* Responsive */
+@media screen and (max-width: 830px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .menu {
+    position: absolute;
+    right: 0;
+    margin-right: 10%;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 11px;
+    z-index: 3;
+  }
+
+  .menuBtn {
+    display: block;
+    cursor: pointer;
+  }
+
+  .menuItems {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 13px;
+    border-radius: 10px;
+    background: var(--menu-bg);
+    padding: 24px 33px;
+    box-shadow: 0 0 6px 0 rgba(0, 0, 0, 0.25);
+    transition: background 0.4s ease;
+  }
+
+  .menuOpen {
+    display: flex;
+    z-index: 1;
+  }
+}
+
+/* 🌗 Toggle Dark / Light Mode (Hiệu ứng trượt mượt) */
+.themeToggle {
+  width: 60px;
+  height: 30px;
+  border-radius: 50px;
+  border: 2px solid var(--color-primary);
+  background: var(--toggle-bg);
+  position: relative;
+  cursor: pointer;
+  transition: background 0.4s ease, border-color 0.3s ease, transform 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 2px;
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+/* Vòng tròn bên trong */
+.toggleCircle {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #facc15; /* mặt trời */
+  color: #000;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translateX(0);
+  transition: transform 0.4s ease, background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Light mode ☀️ */
+.light .toggleCircle {
+  transform: translateX(28px);
+  background-color: #facc15;
+  color: #000;
+}
+
+/* Dark mode 🌙 */
+.dark .toggleCircle {
+  transform: translateX(0);
+  background-color: #3b82f6;
+  color: #fff;
+}
+
+/* Hover + focus nhẹ */
+.themeToggle:hover {
+  transform: scale(1.05);
+  border-color: #8ab4f8;
+}
+.themeToggle:focus {
+  outline: 2px solid #8ab4f8;
+  outline-offset: 2px;
+}
+
+/* Khi navbar được ghim cố định */
+.navbar.fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  margin: 0;
+  padding: 20px 10%;
+  background: var(--navbar-fixed-bg);
+  backdrop-filter: blur(8px);
+  box-shadow: var(--navbar-shadow);
+  transition: all 0.4s ease;
+  z-index: 1000;
+}
+
+/* tạo khoảng trống để nội dung không bị navbar che */
+body.has-fixed-navbar {
+  padding-top: 100px;
+}
+
+/* 🎨 Màu cho từng chế độ */
+:root {
+  --color-primary: #4facfe;
+  --color-secondary: #00f2fe;
+  --color-dark: #1a1a1f;
+  --color-text: #ffffff;
+  --menu-bg: linear-gradient(0deg, rgba(25, 55, 109, 0.2), rgba(25, 55, 109, 1));
+  --toggle-bg: linear-gradient(145deg, #2c2c34, #1a1a20);
+  --navbar-fixed-bg: rgba(20, 20, 20, 0.85);
+  --navbar-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* 🌞 Light Mode */
+[data-theme="light"] {
+  --color-text: #1e1e2f;
+  --color-primary: #0077ff;
+  --color-secondary: #89d6fb;
+  --color-dark: #f0f3fa;
+  --menu-bg: linear-gradient(0deg, rgba(220, 230, 245, 0.85), rgba(240, 245, 255, 0.95));
+  --toggle-bg: linear-gradient(145deg, #d0e6ff, #b8d9ff);
+  --navbar-fixed-bg: rgba(245, 248, 255, 0.85);
+  --navbar-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}

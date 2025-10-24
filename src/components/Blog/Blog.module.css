@@ -1,0 +1,191 @@
+.container {
+  padding: 4rem 2rem;
+  background-color: #f9fafb;
+  text-align: center;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 2rem;
+}
+
+/* Form viết bài */
+.form {
+  background-color: white;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: 600px;
+  margin: 0 auto 2rem;
+}
+
+.form input,
+.form textarea {
+  width: 100%;
+  padding: 0.7rem;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 0.95rem;
+}
+
+.form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.submitBtn {
+  background-color: #2563eb;
+  color: white;
+  font-weight: 600;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.submitBtn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Bộ lọc */
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.tagButton {
+  background-color: #e5e7eb;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tagButton:hover {
+  background-color: #d1d5db;
+}
+
+.active {
+  background-color: #2563eb;
+  color: white;
+}
+
+/* Danh sách bài viết */
+.posts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.postCard {
+  background-color: white;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.postCard:hover {
+  transform: translateY(-4px);
+}
+
+.postTitle {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.postDate {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin: 0.5rem 0;
+}
+
+.postContent {
+  font-size: 0.95rem;
+  color: #374151;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+.tagList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tag {
+  background-color: #eff6ff;
+  color: #2563eb;
+  padding: 0.3rem 0.7rem;
+  border-radius: 15px;
+  font-size: 0.8rem;
+}
+
+.empty {
+  color: #6b7280;
+  font-style: italic;
+}
+
+.homeBtn {
+  position: fixed;       /* Cố định góc màn hình */
+  top: 16px;
+  left: 16px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #2563eb;  /* Màu xanh nổi bật */
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 50px;   /* Bo tròn mềm mại */
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: all 0.3s ease;
+  z-index: 1000;         /* Luôn nổi trên */
+}
+
+.homeBtn:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+}
+
+.icon {
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.homeBtn:hover .icon {
+  transform: translateX(-4px);
+}
+
+/* Mobile: chỉ hiện icon nếu màn hình nhỏ */
+@media (max-width: 480px) {
+  .homeBtn {
+    padding: 8px;
+    font-size: 0; /* ẩn text */
+  }
+  .homeBtn .icon {
+    font-size: 18px; /* chỉ hiện icon */
+  }
+}

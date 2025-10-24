@@ -1,0 +1,105 @@
+@import "../../vars.css";
+
+/* Bố cục tổng thể */
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: stretch;
+  border-radius: 20px;
+  background: linear-gradient(180deg, #576cbc 0%, #132a53 100%);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  padding: 24px;
+  max-width: 340px;
+  min-height: 520px; /* chiều cao đồng đều */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hiệu ứng hover */
+.container:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+
+/* Hình ảnh */
+.image {
+  width: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.image img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Tiêu đề */
+.title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 10px;
+}
+
+/* Mô tả */
+.description {
+  font-size: 0.95rem;
+  color: #dcdcdc;
+  flex-grow: 1;
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+/* Kỹ năng (tags) */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  justify-content: flex-start;
+}
+
+.skill {
+  font-size: 0.85rem;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--color-text);
+  border-radius: 100px;
+  padding: 4px 14px;
+  transition: background 0.2s ease;
+}
+
+.skill:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Liên kết Demo & Source */
+.links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.link {
+  flex: 1;
+  text-align: center;
+  margin: 0 6px;
+  text-decoration: none;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 50px;
+  background: var(--color-primary);
+  padding: 8px 0;
+  transition: all 0.3s ease;
+}
+
+.link:hover {
+  background: #2a58d1;
+  transform: translateY(-2px);
+}

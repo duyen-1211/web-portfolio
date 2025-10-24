@@ -1,0 +1,35 @@
+/* Mặc định là Light Mode */
+:root {
+  /* Colours */
+  --color-text: #000;
+  --color-primary: #576cbc;
+  --color-secondary: #aab7ff;
+  --color-dark: #ffffff;
+  --color-bg: #f5f7ff;
+
+  /* Fonts */
+  --font-roboto: "Roboto";
+}
+
+:root {
+  /* Dark Mode (mặc định) */
+  --color-text: #ffffff;
+  --color-primary: #576cbc;
+  --color-secondary: #19376d;
+  --color-dark: #0b2447;
+  --color-bg: #04152d;
+
+  /* Fonts */
+  --font-roboto: "Roboto", sans-serif;
+}
+
+/* Light Mode */
+:root[data-theme="light"] {
+  --color-text: #111;
+  --color-primary: #2563eb;
+  --color-secondary: #e0e7ff;
+  --color-dark: #f9fafb;
+  --color-bg: #ffffff;
+}
+
+

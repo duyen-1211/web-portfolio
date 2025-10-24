@@ -1,0 +1,149 @@
+.container {
+  max-width: 1000px; /* nhỏ hơn 1100px để vừa màn hình */
+  margin: 80px auto; /* giảm margin trên/dưới cho cân đối */
+  padding: 50px 35px; /* giảm padding để gọn */
+  background: var(--bg-container);
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(6px);
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Dark mode mặc định */
+:root {
+  --bg-container: linear-gradient(135deg, rgba(20, 20, 28, 0.95), rgba(35, 35, 45, 0.85));
+  --text-primary: #ffffff;
+  --text-secondary: #cfcfcf;
+  --timeline-bg: rgba(255, 255, 255, 0.08);
+  --timeline-border: rgba(79, 172, 254, 0.25);
+  --timeline-hover: rgba(79, 172, 254, 0.12); /* giảm opacity hover để dịu mắt */
+}
+
+/* Light mode */
+[data-theme="light"] {
+  --bg-container: linear-gradient(135deg, rgba(240, 245, 255, 0.95), rgba(220, 230, 245, 0.85));
+  --text-primary: #1e1e2f;
+  --text-secondary: #555;
+  --timeline-bg: rgba(255, 255, 255, 0.7);
+  --timeline-border: rgba(79, 172, 254, 0.25);
+  --timeline-hover: rgba(79, 172, 254, 0.15); /* nhẹ hơn */
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 50px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  background: linear-gradient(90deg, #4facfe, #00f2fe);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.timelineContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); /* hơi nhỏ hơn để vừa */
+  gap: 40px; /* giảm gap cho cân đối */
+}
+
+.sectionTitle {
+  font-size: 22px;
+  font-weight: 600;
+  color: #4facfe;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-shadow: 0 0 5px rgba(79, 172, 254, 0.4);
+}
+
+.icon {
+  font-size: 26px;
+  color: #00f2fe;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 0.8; }
+  50% { transform: scale(1.08); opacity: 1; }
+}
+
+.timeline {
+  position: relative;
+  padding-left: 25px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 10px;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, #4facfe, #00f2fe);
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(79, 172, 254, 0.4);
+}
+
+.timelineItem {
+  position: relative;
+  margin-bottom: 30px; /* giảm margin để gọn */
+  transition: all 0.3s ease;
+}
+
+.timelineDot {
+  position: absolute;
+  left: -2px;
+  top: 5px;
+  width: 14px;
+  height: 14px;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  border-radius: 50%;
+  box-shadow: 0 0 8px #00f2fe;
+}
+
+.timelineContent {
+  background: var(--timeline-bg);
+  border-radius: 12px;
+  padding: 16px 20px; /* giảm padding */
+  color: var(--text-primary);
+  transition: all 0.3s ease;
+  border: 1px solid var(--timeline-border);
+}
+
+.timelineContent:hover {
+  background: var(--timeline-hover);
+  transform: translateY(-3px); /* nhẹ nhàng hơn */
+  box-shadow: 0 0 14px rgba(0, 242, 254, 0.15);
+}
+
+.timelineContent h4 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: var(--text-primary);
+}
+
+.role {
+  color: #00bfff;
+  font-weight: 500;
+  font-size: 15px;
+}
+
+.date {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+}
+
+.timelineContent ul {
+  margin-top: 6px;
+  padding-left: 16px;
+}
+
+.timelineContent li {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}

@@ -1,0 +1,34 @@
+{
+  "education": [
+    {
+      "school": "Van Lang University",
+      "degree": "Fourth-year Software Engineering student",
+      "startDate": "2022",
+      "endDate": "Present",
+      "description": "Developed and improved responsive websites using React and Tailwind CSS. Worked with UI designers to turn Figma prototypes into real user interfaces. Focused on layout optimization and better user experience on both desktop and mobile."
+    }
+  ],
+
+  "experience": [
+    {
+      "company": "GIA NGHI EQUIPMENT SERVICES TRADING COMPANY LIMITED",
+      "role": "Frontend Developer Intern",
+      "description": "Built responsive web pages with React and CSS. Worked with backend team on API integration."
+    },
+    {
+      "company": "Personal & Academic Projects",
+      "role": "Frontend Developer & UX/UI Designer",
+      "description": "Developed web apps with React and CSS. Designed mobile interfaces and prototypes with Figma."
+    },
+    {
+      "company": "Mobile App Projects",
+      "role": "React Native Developer",
+      "description": "Created mobile apps using React Native, implementing navigation, storage, and API integration."
+    },
+    {
+      "company": "UX/UI Design Works",
+      "role": "UX/UI Designer",
+      "description": "Designed wireframes and prototypes using Figma, focusing on simple and user-friendly interfaces."
+    }
+  ]
+}
