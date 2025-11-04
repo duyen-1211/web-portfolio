@@ -1,16 +1,36 @@
-# React + Vite
+# 🌐 Web Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A personal website showcasing my profile, skills, and featured projects.  
+This project was created to demonstrate my web design and front-end development skills.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- **About Me:** Personal information, education, and career goals.  
+- **Skills:** Interactive progress bars to display technical abilities.  
+- **Projects:** A gallery of past works with images, descriptions, and demo links.  
+- **Contact:** Simple contact form and links to social media.  
+- Fully **responsive design** that works smoothly on both mobile and desktop devices.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🧩 Technologies Used
+- **Languages:** HTML, CSS, JavaScript  
+- **Frameworks/Libraries:** ReactJS (or Vite + Tailwind CSS if used)  
+- **Tools:** Git, VS Code, Netlify / Vercel for deployment
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ⚙️ Installation & Usage
+```bash
+# 1. Clone the repository
+git clone https://github.com/yourusername/web-portfolio.git
+
+# 2. Navigate into the folder
+cd web-portfolio
+
+# 3. Install dependencies
+npm install
+
+# 4. Start the development server
+npm start
