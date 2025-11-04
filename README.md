@@ -5,6 +5,11 @@ This project was created to demonstrate my web design and front-end development 
 
 ---
 
+## 🔗 Live Demo
+👉 [View the Project Here](https://portfolio-duyen.netlify.app/)
+
+---
+
 ## 🚀 Features
 - **About Me:** Personal information, education, and career goals.  
 - **Skills:** Interactive progress bars to display technical abilities.  
@@ -34,8 +39,3 @@ npm install
 
 # 4. Start the development server
 npm start
-
----
-
-## ⚙️ Demo
-https://portfolio-duyen.netlify.app/
